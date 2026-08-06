@@ -1,130 +1,382 @@
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-tint": "#565e74", "inverse-on-surface": "#ffede4", "error": "#ba1a1a", "surface-container-highest": "#fbddca", "surface-variant": "#fbddca", "outline-variant": "#c6c6cd", "surface": "#fff8f5", "primary-fixed": "#dae2fd", "surface-container": "#ffeade", "on-tertiary-container": "#008ebf", "tertiary-fixed-dim": "#7bd0ff", "secondary": "#0051d5", "primary-container": "#131b2e", "inverse-primary": "#bec6e0", "on-surface-variant": "#45464d", "surface-container-low": "#fff1ea", "inverse-surface": "#3f2c20", "on-secondary-container": "#fefcff", "on-secondary": "#ffffff", "secondary-container": "#316bf3", "on-primary-container": "#7c839b", "background": "#fff8f5", "primary-fixed-dim": "#bec6e0", "on-error-container": "#93000a", "surface-dim": "#f2d4c2", "on-error": "#ffffff", "on-primary": "#ffffff", "on-primary-fixed": "#131b2e", "tertiary-fixed": "#c4e7ff", "on-tertiary": "#ffffff", "secondary-fixed-dim": "#b4c5ff", "tertiary": "#000000", "primary": "#000000", "tertiary-container": "#001e2c", "outline": "#76777d", "on-background": "#28180d", "on-tertiary-fixed": "#001e2c", "secondary-fixed": "#dbe1ff", "on-secondary-fixed": "#00174b", "on-primary-fixed-variant": "#3f465c", "error-container": "#ffdad6", "surface-container-lowest": "#ffffff", "surface-bright": "#fff8f5", "on-tertiary-fixed-variant": "#004c69", "surface-container-high": "#ffe3d2", "on-surface": "#28180d", "on-secondary-fixed-variant": "#003ea8" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter": "24px", "unit": "8px", "margin-mobile": "20px", "margin-desktop": "64px", "section-gap": "120px", "container-max": "1280px" }, "fontFamily": { "headline-lg": ["Outfit"], "headline-lg-mobile": ["Outfit"], "display-lg": ["Outfit"], "body-md": ["Outfit"], "headline-md": ["Outfit"], "display-lg-mobile": ["Outfit"], "body-lg": ["Outfit"], "label-sm": ["Outfit"] }, "fontSize": { "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "600"}], "headline-lg-mobile": ["32px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.04em", "fontWeight": "700"}], "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}], "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}], "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}], "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}] } } } };</script><style>@layer base { body { overscroll-behavior: none; } .pt-safe { padding-top: env(safe-area-inset-top, 0); } } ::-webkit-scrollbar { display: none; }</style></head><body class="bg-surface font-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 flex items-center px-margin-mobile gap-unit"><button class="w-10 h-10 flex items-center justify-center text-on-surface" onclick="history.back()"><span class="material-symbols-outlined">arrow_back_ios_new</span></button><h1 class="text-headline-md font-headline-md text-on-surface ml-2">Learning</h1></div></header><main class="relative pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
-<!-- Learning Section -->
-<section class="px-margin-mobile py-12 relative overflow-hidden">
-<div class="absolute inset-0 bg-surface-container opacity-50 z-0 pointer-events-none" style="background-image: url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.65%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22 opacity=%220.05%22/%3E%3C/svg%3E'); mix-blend-mode: overlay;"></div>
-<div class="relative z-10 flex flex-col gap-6">
-<div class="inline-flex items-center gap-2 self-start px-4 py-1.5 rounded-full bg-secondary-container/10 border border-secondary/20">
-<span class="material-symbols-outlined text-secondary text-sm">code</span>
-<span class="text-label-sm font-label-sm text-on-surface-variant tracking-wider uppercase">My Journey</span>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;scroll-behavior:smooth;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}.glitter-surface{position:relative;overflow:hidden;}.glitter-surface::after{content:'';position:absolute;inset:0;opacity:0.05;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"surface-dim":"#f2d4c2","primary":"#000000","outline":"#76777d","on-surface-variant":"#45464d","on-tertiary-fixed-variant":"#004c69","surface":"#fff8f5","background":"#fff8f5","inverse-on-surface":"#ffede4","tertiary-container":"#001e2c","on-surface":"#28180d","surface-container-low":"#fff1ea","on-secondary-container":"#fefcff","secondary-container":"#316bf3","on-error":"#ffffff","inverse-surface":"#3f2c20","on-primary-fixed":"#131b2e","error-container":"#ffdad6","tertiary-fixed-dim":"#7bd0ff","surface-container":"#ffeade","secondary-fixed":"#dbe1ff","on-primary-fixed-variant":"#3f465c","outline-variant":"#c6c6cd","on-background":"#28180d","on-primary":"#ffffff","on-tertiary-fixed":"#001e2c","on-secondary-fixed-variant":"#003ea8","on-tertiary":"#ffffff","surface-container-lowest":"#ffffff","tertiary":"#000000","primary-container":"#131b2e","on-secondary":"#ffffff","secondary":"#0051d5","inverse-primary":"#bec6e0","secondary-fixed-dim":"#b4c5ff","surface-variant":"#fbddca","primary-fixed-dim":"#bec6e0","primary-fixed":"#dae2fd","on-error-container":"#93000a","surface-bright":"#fff8f5","surface-tint":"#565e74","on-primary-container":"#7c839b","surface-container-highest":"#fbddca","tertiary-fixed":"#c4e7ff","on-secondary-fixed":"#00174b","on-tertiary-container":"#008ebf","surface-container-high":"#ffe3d2","error":"#ba1a1a"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"container-max":"1280px","margin-mobile":"20px","unit":"8px","margin-desktop":"64px","gutter":"24px","section-gap":"120px"},"fontFamily":{"label-sm":["Outfit"],"display-lg-mobile":["Outfit"],"headline-lg-mobile":["Outfit"],"headline-md":["Outfit"],"display-lg":["Outfit"],"body-lg":["Outfit"],"headline-lg":["Outfit"],"body-md":["Outfit"]},"fontSize":{"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.1em","fontWeight":"600"}],"display-lg-mobile":["48px",{"lineHeight":"52px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg-mobile":["32px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"display-lg":["72px",{"lineHeight":"80px","letterSpacing":"-0.04em","fontWeight":"700"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}</script><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/symbols/outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-surface font-body-md text-on-surface glitter-surface"><header class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-xl shadow-[0_4px_30px_rgba(56,189,248,0.05)] border-b border-secondary/10"><div class="h-20 max-w-container-max mx-auto px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-4"><div class="w-10 h-10 bg-gradient-to-br from-secondary to-on-tertiary-container rounded-full flex items-center justify-center shadow-[0_0_15px_rgba(56,189,248,0.3)] glitter-surface"><span class="material-symbols-outlined text-white text-[24px]">album</span></div><span class="font-headline-md text-headline-md tracking-tighter text-on-surface">SHEA LEA</span></div><nav class="hidden lg:flex items-center gap-gutter" data-active-classes="text-secondary font-semibold"><a aria-current="page" class="transition-all duration-300 text-secondary font-semibold" data-path="home" href="#home">Home</a><a class="text-body-md font-body-md text-on-surface-variant hover:text-secondary transition-all duration-300" data-path="about" href="#about">About</a><a class="text-body-md font-body-md text-on-surface-variant hover:text-secondary transition-all duration-300" data-path="journey" href="#journey">Journey</a><a class="text-body-md font-body-md text-on-surface-variant hover:text-secondary transition-all duration-300" data-path="music" href="#music">Music</a><a class="text-body-md font-body-md text-on-surface-variant hover:text-secondary transition-all duration-300" data-path="contact" href="#contact">Contact</a></nav><div class="flex items-center gap-6"><button class="p-2 hover:bg-surface-container rounded-full transition-colors"><span class="material-symbols-outlined text-on-surface-variant">search</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-lg"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="pt-20 w-full"><div class="flex flex-col w-full relative">
+<!-- Hero Section -->
+<section class="w-full min-h-[870px] flex items-center justify-center relative overflow-hidden px-margin-desktop py-section-gap" id="home">
+<!-- Decorative Glitter -->
+<div class="absolute inset-0 pointer-events-none z-0 overflow-hidden">
+<div class="absolute -top-40 -right-40 w-96 h-96 bg-gradient-to-br from-secondary/20 to-tertiary-fixed-dim/20 rounded-full blur-[100px]"></div>
+<div class="absolute bottom-20 left-10 w-72 h-72 bg-gradient-to-tr from-secondary-container/20 to-transparent rounded-full blur-[80px]"></div>
+<div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.8%22 numOctaves=%224%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22 opacity=%220.03%22/%3E%3C/svg%3E')] opacity-30 pointer-events-none mix-blend-overlay"></div>
 </div>
-<h2 class="text-headline-lg-mobile font-headline-lg-mobile text-on-surface">Learning <br/><span class="text-secondary bg-clip-text text-transparent bg-gradient-to-r from-secondary to-tertiary-fixed-dim">HTML &amp; CSS</span></h2>
-<p class="text-body-lg font-body-lg text-on-surface-variant leading-relaxed">
-        Transitioning from the stage to the screen, my journey into web development started with the fundamentals of structure and style. Much like composing music, writing HTML and CSS requires rhythm, balance, and an eye for harmony. What began as a curiosity has evolved into a passionate pursuit of crafting digital experiences that are as emotionally resonant as a live performance.
-      </p>
-<div class="grid grid-cols-2 gap-4 mt-4">
-<div class="bg-surface-container p-4 rounded-xl shadow-sm border border-secondary/10 flex flex-col items-center justify-center gap-2">
-<span class="material-symbols-outlined text-3xl text-secondary">html</span>
-<span class="text-label-sm font-label-sm text-on-surface-variant">Structure</span>
+<div class="max-w-container-max mx-auto w-full grid grid-cols-12 gap-gutter relative z-10 items-center">
+<!-- Text Content -->
+<div class="col-span-12 lg:col-span-6 flex flex-col gap-6 pt-12 lg:pt-0">
+<div class="flex items-center gap-3">
+<span class="w-12 h-[1px] bg-secondary opacity-50 block"></span>
+<span class="text-label-sm uppercase tracking-[0.2em] text-secondary">Band Member • Student • Future Web Developer</span>
 </div>
-<div class="bg-surface-container p-4 rounded-xl shadow-sm border border-secondary/10 flex flex-col items-center justify-center gap-2">
-<span class="material-symbols-outlined text-3xl text-secondary">css</span>
-<span class="text-label-sm font-label-sm text-on-surface-variant">Style</span>
+<h1 class="text-display-lg font-display-lg text-on-surface leading-tight relative">
+          Hello, <br/> I am <span class="relative inline-block text-secondary">
+            Shea Lea
+             <div class="absolute bottom-1 left-0 w-full h-3 bg-tertiary-fixed-dim/30 -z-10 mix-blend-multiply rounded-sm"></div>
+</span>
+</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-md mt-4">
+          Blending the rhythm of live performance with the logic of digital creation. I craft experiences on stage and build foundations in code.
+        </p>
+<div class="flex flex-wrap gap-4 mt-8">
+<button class="group relative px-8 py-4 bg-gradient-to-br from-primary-container to-secondary rounded-full overflow-hidden shadow-[0_10px_30px_rgba(49,107,243,0.2)] hover:shadow-[0_15px_40px_rgba(49,107,243,0.3)] transition-all duration-300 transform hover:scale-[1.02]">
+<div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noise%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.9%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noise)%22 opacity=%220.1%22/%3E%3C/svg%3E')] mix-blend-overlay pointer-events-none"></div>
+<div class="absolute inset-0 bg-secondary/0 group-hover:bg-secondary/20 transition-colors duration-300"></div>
+<span class="relative z-10 text-on-primary font-body-md font-semibold flex items-center gap-2">
+               Explore Portfolio
+               <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</span>
+</button>
+<button class="px-8 py-4 rounded-full border border-secondary/20 bg-surface/50 backdrop-blur-md text-on-surface font-body-md font-semibold hover:bg-surface-container transition-all duration-300 flex items-center gap-2">
+            Contact Me
+            <span class="material-symbols-outlined text-[18px]">mail</span>
+</button>
+</div>
+</div>
+<!-- Image Area -->
+<div class="col-span-12 lg:col-span-6 relative mt-16 lg:mt-0">
+<div class="relative w-full aspect-[4/5] max-w-[500px] mx-auto lg:ml-auto group">
+<!-- Glass backing -->
+<div class="absolute -inset-4 bg-surface-container/40 backdrop-blur-2xl rounded-2xl border border-secondary/10 shadow-xl transform rotate-3 transition-transform duration-500 group-hover:rotate-6"></div>
+<!-- Image Container -->
+<div class="relative w-full h-full rounded-xl overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.1)]">
+<div class="absolute inset-0 bg-secondary/10 mix-blend-color-burn z-10 pointer-events-none"></div>
+<img alt="Shea Lea Portrait" class="w-full h-full object-cover object-center filter contrast-110 saturate-110 transform transition-transform duration-700 group-hover:scale-105" data-alt="High-fashion, artistic portrait of Shea Lea, a young musician and student, bathed in soft, moody cyan and deep blue stage lighting. She is holding a bass guitar or adjusting a microphone stand. The background is dark and atmospheric, creating a premium, editorial feel consistent with modern music photography. Metallic accents catch the light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAw4WZQMESvM6n-vQUb-CLGQ14xkEoJXNT-dnXwFNfZfFjqbUTWLzooKVE1q5NjRNOAsTwTNUwt4izUpPITR_Fp3p9n_je6bt8IqoPBcTQVqMfR_vURvl2fMG_lvfxy6Zz2DLoTrW2qZdFk8PaVl7Iz1XPaiqrDJbGF_OWnAAF-Wrd8kHkNSymfvwBP-RnZGVnXIkFrTpR68h2U6SNERnrkb167nbQlfsWOXBfHlifPMoLqGZZ9hthDWQ"/>
+</div>
+<!-- Floating Badge -->
+<div class="absolute -bottom-6 -left-6 bg-surface/90 backdrop-blur-xl border border-secondary/20 rounded-2xl p-4 shadow-lg flex items-center gap-4 animate-[float_4s_ease-in-out_infinite]">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">queue_music</span>
+</div>
+<div>
+<div class="text-label-sm text-outline uppercase tracking-wider">Latest Track</div>
+<div class="text-body-md font-semibold text-on-surface">Midnight Echoes</div>
+</div>
+</div>
 </div>
 </div>
 </div>
 </section>
-<!-- Showcase Slider -->
-<section class="py-12 bg-surface-container-low relative">
-<div class="px-margin-mobile flex justify-between items-end mb-6">
+<!-- About Me Section -->
+<section class="px-margin-desktop py-section-gap relative z-10" id="about">
+<div class="max-w-container-max mx-auto flex flex-col gap-gutter">
+<div class="flex flex-col gap-unit items-center text-center">
+<h2 class="font-display-lg text-display-lg text-on-surface">About Me</h2>
+<div class="w-16 h-1 rounded-full bg-secondary-container"></div>
+</div>
+<div class="bg-surface/70 backdrop-blur-xl rounded-xl p-gutter shadow-[0_20px_40px_rgba(56,189,248,0.05)] border-t border-l border-[#38BDF8]/20 relative overflow-hidden mx-auto max-w-4xl">
+<div class="absolute -right-20 -top-20 w-64 h-64 bg-secondary-fixed/20 blur-3xl rounded-full pointer-events-none"></div>
+<p class="font-body-lg text-body-lg text-on-surface relative z-10">
+        Hi, I'm Shea. I'm a passionate creative balancing on the tightrope between art and logic. My journey started with a deep-seated love for music, the raw energy of live performances, and the technical precision required to produce the perfect sound.
+      </p>
+<p class="font-body-lg text-body-lg text-on-surface mt-unit relative z-10">
+        Recently, I've channeled that same obsessive attention to detail into the digital world. I am fascinated by web development—crafting interfaces that don't just function, but feel alive, rhythmic, and intentional. I believe a great website should evoke the same emotional response as a perfectly mixed track.
+      </p>
+</div>
+</div>
+</section>
+<!-- My Journey Section -->
+<section class="px-margin-desktop py-section-gap relative z-10 bg-surface-container-low" id="journey">
+<div class="max-w-container-max mx-auto flex flex-col gap-gutter">
+<div class="flex flex-col gap-unit items-center text-center mb-gutter">
+<h2 class="font-display-lg text-display-lg text-on-surface">My Journey</h2>
+<div class="w-16 h-1 rounded-full bg-secondary-container"></div>
+</div>
+<div class="relative pl-6 mx-auto max-w-4xl w-full">
+<div class="absolute left-0 top-0 bottom-0 w-px bg-gradient-to-b from-secondary/50 via-tertiary-fixed-dim/50 to-transparent"></div>
+<div class="relative flex flex-col gap-8">
+<!-- Timeline Item 1 -->
+<div class="relative group">
+<div class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-surface border-2 border-secondary-container z-10 shadow-[0_0_10px_rgba(56,189,248,0.5)] transition-transform duration-300 group-hover:scale-125"></div>
+<div class="bg-surface/80 backdrop-blur-md rounded-lg p-6 shadow-sm border border-[#38BDF8]/10 group-hover:shadow-[0_10px_30px_rgba(56,189,248,0.1)] transition-all duration-300">
+<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase mb-1 block">The Beginning</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Masuk SMA</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Stepping into a new world of possibilities, where my creative interests began to take shape.</p>
+</div>
+</div>
+<!-- Timeline Item 2 -->
+<div class="relative group">
+<div class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-surface border-2 border-secondary-container z-10 shadow-[0_0_10px_rgba(56,189,248,0.5)] transition-transform duration-300 group-hover:scale-125"></div>
+<div class="bg-surface/80 backdrop-blur-md rounded-lg p-6 shadow-sm border border-[#38BDF8]/10 group-hover:shadow-[0_10px_30px_rgba(56,189,248,0.1)] transition-all duration-300">
+<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase mb-1 block">Finding Rhythm</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Menjadi Anggota Band</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Discovered the power of collaboration and the unique dynamic of creating music with others.</p>
+</div>
+</div>
+<!-- Timeline Item 3 -->
+<div class="relative group">
+<div class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-surface border-2 border-secondary-container z-10 shadow-[0_0_10px_rgba(56,189,248,0.5)] transition-transform duration-300 group-hover:scale-125"></div>
+<div class="bg-surface/80 backdrop-blur-md rounded-lg p-6 shadow-sm border border-[#38BDF8]/10 group-hover:shadow-[0_10px_30px_rgba(56,189,248,0.1)] transition-all duration-300 flex gap-6 items-center">
+<div class="bg-cover bg-center w-48 h-32 rounded-md opacity-90 hidden sm:block" data-alt="A moody, high-contrast photo of a live band performing on stage under dramatic cyan and magenta lighting, captured from the audience perspective, energetic and raw." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC8_81QWsrZcQGbYA2s2fSVWSuTqc_vcVuE_te6OXRyCt5e7UGspnJPHivM6XXzFdRXKAXOc1MfhGkghkHBurbi2OJTlOkPmQloI2Bybgdj45Ohl072k1qeUkKlR1OTUg4CNqMBFDYttzT9tDPcU7hVnaxf0uaVoyYSzRyduCbTWHNunp-4dwOMWJHJS_HrP_xKt2EyUIrtfwWcWFhCTcYxZLPfvLB3P2c_8y9tJED0UGfNUyEgJQa7lw')"></div>
 <div>
-<h2 class="text-headline-md font-headline-md text-on-surface">Project Showcase</h2>
-<p class="text-body-md font-body-md text-on-surface-variant mt-1">Recent experiments and builds</p>
-</div>
-<div class="flex gap-2">
-<button class="w-8 h-8 rounded-full bg-surface shadow-sm flex items-center justify-center text-on-surface hover:text-secondary transition-colors" onclick="document.getElementById('project-slider').scrollBy({left: -200, behavior: 'smooth'})">
-<span class="material-symbols-outlined text-sm">arrow_back_ios_new</span>
-</button>
-<button class="w-8 h-8 rounded-full bg-surface shadow-sm flex items-center justify-center text-on-surface hover:text-secondary transition-colors" onclick="document.getElementById('project-slider').scrollBy({left: 200, behavior: 'smooth'})">
-<span class="material-symbols-outlined text-sm">arrow_forward_ios</span>
-</button>
+<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase mb-1 block">Live Energy</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Tampil di Berbagai Panggung</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Translating practice into performance, experiencing the connection with an audience.</p>
 </div>
 </div>
-<div class="flex overflow-x-auto snap-x snap-mandatory gap-4 px-margin-mobile pb-8 pt-2 scroll-smooth" id="project-slider" style="scrollbar-width: none;">
+</div>
+<!-- Timeline Item 4 -->
+<div class="relative group">
+<div class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-surface border-2 border-tertiary-fixed-dim z-10 shadow-[0_0_10px_rgba(56,189,248,0.5)] transition-transform duration-300 group-hover:scale-125"></div>
+<div class="bg-surface/80 backdrop-blur-md rounded-lg p-6 shadow-sm border border-[#38BDF8]/10 group-hover:shadow-[0_10px_30px_rgba(56,189,248,0.1)] transition-all duration-300">
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim tracking-widest uppercase mb-1 block">New Syntax</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Belajar HTML</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Structuring content in the digital realm. The foundational chords of the web.</p>
+</div>
+</div>
+<!-- Timeline Item 5 -->
+<div class="relative group">
+<div class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-surface border-2 border-tertiary-fixed-dim z-10 shadow-[0_0_10px_rgba(56,189,248,0.5)] transition-transform duration-300 group-hover:scale-125"></div>
+<div class="bg-surface/80 backdrop-blur-md rounded-lg p-6 shadow-sm border border-[#38BDF8]/10 group-hover:shadow-[0_10px_30px_rgba(56,189,248,0.1)] transition-all duration-300">
+<span class="font-label-sm text-label-sm text-tertiary-fixed-dim tracking-widest uppercase mb-1 block">Styling the Sound</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Belajar CSS</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Adding aesthetics and layout. Turning raw structure into a visually compelling experience.</p>
+</div>
+</div>
+<!-- Timeline Item 6 -->
+<div class="relative group">
+<div class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-surface border-2 border-tertiary-fixed-dim z-10 shadow-[0_0_15px_rgba(56,189,248,0.8)] transition-transform duration-300 group-hover:scale-125"></div>
+<div class="bg-gradient-to-br from-primary-container to-secondary rounded-lg p-6 shadow-[0_20px_40px_rgba(56,189,248,0.15)] relative overflow-hidden group-hover:shadow-[0_20px_50px_rgba(56,189,248,0.25)] transition-all duration-300">
+<div class="absolute inset-0 metallic-glitter opacity-30"></div>
+<span class="font-label-sm text-label-sm text-tertiary-fixed tracking-widest uppercase mb-1 block relative z-10">Current Stage</span>
+<h3 class="font-headline-md text-headline-md text-on-primary relative z-10">Membangun Website Portofolio</h3>
+<p class="font-body-md text-body-md text-primary-fixed relative z-10 mt-2">Fusing music identity with front-end skills to create a digital home that resonates.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Music Experience & Skills Matrix Section -->
+<section class="px-margin-desktop py-section-gap relative" id="music">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-margin-desktop">
+<!-- Music Experience -->
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-gutter flex items-center gap-unit">
+<span class="material-symbols-outlined text-secondary text-[40px] font-variation-settings-'FILL'-1">library_music</span>
+        Music Experience
+      </h2>
+<div class="flex flex-col gap-unit">
+<article class="bg-surface/70 backdrop-blur-md rounded-xl p-gutter border border-secondary/30 shadow-[0_4px_24px_rgba(56,189,248,0.05)] relative overflow-hidden transition-transform duration-300 hover:scale-105 group">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-fixed/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative z-10">
+<div class="flex items-start justify-between mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Bergabung dengan Band</h3>
+<span class="material-symbols-outlined text-secondary opacity-50 group-hover:opacity-100 transition-opacity">group_add</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Vocalist and creative lead, driving the sonic direction and performance energy.</p>
+</div>
+</article>
+<article class="bg-surface/70 backdrop-blur-md rounded-xl p-gutter border border-secondary/30 shadow-[0_4px_24px_rgba(56,189,248,0.05)] relative overflow-hidden transition-transform duration-300 hover:scale-105 group">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-fixed/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative z-10">
+<div class="flex items-start justify-between mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Pengalaman Tampil</h3>
+<span class="material-symbols-outlined text-secondary opacity-50 group-hover:opacity-100 transition-opacity">stadium</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Over 50 live shows, from intimate venues to festival main stages.</p>
+</div>
+</article>
+<article class="bg-surface/70 backdrop-blur-md rounded-xl p-gutter border border-secondary/30 shadow-[0_4px_24px_rgba(56,189,248,0.05)] relative overflow-hidden transition-transform duration-300 hover:scale-105 group">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-fixed/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative z-10">
+<div class="flex items-start justify-between mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Kolaborasi</h3>
+<span class="material-symbols-outlined text-secondary opacity-50 group-hover:opacity-100 transition-opacity">handshake</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Featured on tracks with rising producers and established indie artists.</p>
+</div>
+</article>
+</div>
+</div>
+<!-- Skills Matrix -->
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-gutter flex items-center gap-unit">
+<span class="material-symbols-outlined text-secondary text-[40px] font-variation-settings-'FILL'-1">psychology</span>
+        Skills Matrix
+      </h2>
+<div class="flex flex-col gap-gutter">
+<div class="bg-surface-container rounded-2xl p-gutter shadow-sm relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary/10 rounded-full blur-2xl -mr-16 -mt-16 pointer-events-none"></div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-unit">Music Skills</h3>
+<div class="flex flex-wrap gap-2">
+<div class="inline-flex items-center gap-1 px-4 py-2 rounded-full border border-secondary/40 bg-surface/50">
+<span class="material-symbols-outlined text-[18px] text-secondary">mic</span>
+<span class="font-label-sm text-label-sm text-on-surface">Vocal</span>
+</div>
+<div class="inline-flex items-center gap-1 px-4 py-2 rounded-full border border-secondary/40 bg-surface/50">
+<span class="material-symbols-outlined text-[18px] text-secondary">celebration</span>
+<span class="font-label-sm text-label-sm text-on-surface">Live Performance</span>
+</div>
+<div class="inline-flex items-center gap-1 px-4 py-2 rounded-full border border-secondary/40 bg-surface/50">
+<span class="material-symbols-outlined text-[18px] text-secondary">bolt</span>
+<span class="font-label-sm text-label-sm text-on-surface">Stage Presence</span>
+</div>
+<div class="inline-flex items-center gap-1 px-4 py-2 rounded-full border border-secondary/40 bg-surface/50">
+<span class="material-symbols-outlined text-[18px] text-secondary">edit_note</span>
+<span class="font-label-sm text-label-sm text-on-surface">Song Writing</span>
+</div>
+<div class="inline-flex items-center gap-1 px-4 py-2 rounded-full border border-secondary/40 bg-surface/50">
+<span class="material-symbols-outlined text-[18px] text-secondary">people</span>
+<span class="font-label-sm text-label-sm text-on-surface">Collaboration</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container rounded-2xl p-gutter shadow-sm relative overflow-hidden">
+<div class="absolute bottom-0 right-0 w-32 h-32 bg-primary-fixed/20 rounded-full blur-2xl -mr-16 -mb-16 pointer-events-none"></div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-unit">Technical Skills</h3>
+<div class="flex flex-wrap gap-2">
+<div class="inline-flex items-center gap-1 px-4 py-2 rounded-full border border-secondary/40 bg-surface/50">
+<span class="material-symbols-outlined text-[18px] text-secondary">html</span>
+<span class="font-label-sm text-label-sm text-on-surface">HTML5</span>
+</div>
+<div class="inline-flex items-center gap-1 px-4 py-2 rounded-full border border-secondary/40 bg-surface/50">
+<span class="material-symbols-outlined text-[18px] text-secondary">css</span>
+<span class="font-label-sm text-label-sm text-on-surface">CSS3</span>
+</div>
+<div class="inline-flex items-center gap-1 px-4 py-2 rounded-full border border-secondary/40 bg-surface/50">
+<span class="material-symbols-outlined text-[18px] text-secondary">devices</span>
+<span class="font-label-sm text-label-sm text-on-surface">Responsive Design</span>
+</div>
+<div class="inline-flex items-center gap-1 px-4 py-2 rounded-full border border-secondary/40 bg-surface/50">
+<span class="material-symbols-outlined text-[18px] text-secondary">view_quilt</span>
+<span class="font-label-sm text-label-sm text-on-surface">UI Layout</span>
+</div>
+<div class="inline-flex items-center gap-1 px-4 py-2 rounded-full border border-secondary/40 bg-surface/50">
+<span class="material-symbols-outlined text-[18px] text-secondary">web</span>
+<span class="font-label-sm text-label-sm text-on-surface">Basic Web Design</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Project Showcase Section -->
+<section class="py-section-gap bg-surface-container-low relative">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex justify-between items-end mb-10">
+<div>
+<h2 class="text-display-lg-mobile font-display-lg text-on-surface">Project Showcase</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant mt-2">Recent experiments and builds</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
 <!-- Card 1 -->
-<div class="snap-center shrink-0 w-[280px] bg-white/70 backdrop-blur-xl rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-secondary/10 relative group">
+<div class="bg-white/70 backdrop-blur-xl rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-secondary/10 relative group">
 <div class="absolute inset-0 bg-gradient-to-br from-white/50 to-transparent pointer-events-none z-10"></div>
-<div class="h-40 w-full relative">
-<img class="w-full h-full object-cover" data-alt="Screenshot of a sleek, modern landing page design for a fictional music festival, featuring dark mode with metallic blue neon accents, glassmorphic cards, and dynamic typography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAo4Wn9DvRQ2ShrENJCQX_ezuC2Ah3E3AZx9WsYlkgPYLXPOVxNhlH7edG1eNhgzZy5gU6GVRCAOVxJshoGVkuVyF8xMutdIMSz90nAR4RwjzsnBu4cQLBY-QUUpP7xv7s-l8X3pJR2pq0H1oMew88R1LRjQnd8hJDrGLjSKitNE1bWdS93CXq19J-sI_Il3lCJJ1PYfiR2I0nsitlmc5btXbJh8XtJuKZUkmL68D14v9L3muvoMCWSHA"/>
+<div class="h-56 w-full relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Screenshot of a sleek, modern landing page design for a fictional music festival" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAo4Wn9DvRQ2ShrENJCQX_ezuC2Ah3E3AZx9WsYlkgPYLXPOVxNhlH7edG1eNhgzZy5gU6GVRCAOVxJshoGVkuVyF8xMutdIMSz90nAR4RwjzsnBu4cQLBY-QUUpP7xv7s-l8X3pJR2pq0H1oMew88R1LRjQnd8hJDrGLjSKitNE1bWdS93CXq19J-sI_Il3lCJJ1PYfiR2I0nsitlmc5btXbJh8XtJuKZUkmL68D14v9L3muvoMCWSHA"/>
 <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-<span class="absolute bottom-3 left-3 text-white text-label-sm font-label-sm bg-black/30 backdrop-blur-md px-2 py-1 rounded-md">Web Design</span>
+<span class="absolute bottom-4 left-4 text-white text-label-sm font-label-sm bg-black/30 backdrop-blur-md px-3 py-1.5 rounded-md">Web Design</span>
 </div>
-<div class="p-5 flex flex-col gap-3 relative z-20">
-<h3 class="text-body-lg font-headline-md text-on-surface font-semibold">Festival Landing Page</h3>
-<p class="text-body-md font-body-md text-on-surface-variant line-clamp-2 text-sm">A responsive promotional page for an electronic music event, focusing on immersive visuals.</p>
-<button class="mt-2 text-sm font-label-sm text-white bg-gradient-to-r from-primary-container to-secondary py-2.5 px-4 rounded-lg flex items-center justify-center gap-2 hover:scale-[1.02] transition-transform shadow-[0_10px_20px_rgba(56,189,248,0.15)]">
-                 Lihat Project <span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+<div class="p-6 flex flex-col gap-4 relative z-20">
+<h3 class="text-headline-md font-headline-md text-on-surface font-semibold">Festival Landing Page</h3>
+<p class="text-body-md font-body-md text-on-surface-variant line-clamp-3">A responsive promotional page for an electronic music event, focusing on immersive visuals.</p>
+<button class="mt-4 text-sm font-label-sm text-white bg-gradient-to-r from-primary-container to-secondary py-3 px-6 rounded-xl flex items-center justify-center gap-2 hover:scale-[1.02] transition-transform shadow-[0_10px_20px_rgba(56,189,248,0.15)] w-full">
+            Lihat Project <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
 </button>
 </div>
 </div>
 <!-- Card 2 -->
-<div class="snap-center shrink-0 w-[280px] bg-white/70 backdrop-blur-xl rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-secondary/10 relative group">
+<div class="bg-white/70 backdrop-blur-xl rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-secondary/10 relative group">
 <div class="absolute inset-0 bg-gradient-to-br from-white/50 to-transparent pointer-events-none z-10"></div>
-<div class="h-40 w-full relative">
-<img class="w-full h-full object-cover" data-alt="Screenshot of a minimalist digital personal business card. It features a soft white background, a circular portrait photo, and elegant typography with subtle blue glitter accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEpz5-0pMw9DvVl9QI8n132WbZ21CGm7TG4pGkEEeQWxDb4XZqh4vs8FGiiblkBH0oBSVen4BZxeKwspexdribDoSYnvrjG3GOiuDVY4n6ezDATV9CgrVl05jYEUgcdrTYMoewox8ymZA2bNySYskaHU4ftAVQIGIWrBu7oxGuNZ3td8uFMOC1okKTH-aGD-Ys8_xA36CXvsFfoftSVEv06XmO2wjEmEuYLKmovBBTre2P8vDl7Mf4YQ"/>
+<div class="h-56 w-full relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Screenshot of a minimalist digital personal business card" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEpz5-0pMw9DvVl9QI8n132WbZ21CGm7TG4pGkEEeQWxDb4XZqh4vs8FGiiblkBH0oBSVen4BZxeKwspexdribDoSYnvrjG3GOiuDVY4n6ezDATV9CgrVl05jYEUgcdrTYMoewox8ymZA2bNySYskaHU4ftAVQIGIWrBu7oxGuNZ3td8uFMOC1okKTH-aGD-Ys8_xA36CXvsFfoftSVEv06XmO2wjEmEuYLKmovBBTre2P8vDl7Mf4YQ"/>
 <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-<span class="absolute bottom-3 left-3 text-white text-label-sm font-label-sm bg-black/30 backdrop-blur-md px-2 py-1 rounded-md">UI Component</span>
+<span class="absolute bottom-4 left-4 text-white text-label-sm font-label-sm bg-black/30 backdrop-blur-md px-3 py-1.5 rounded-md">UI Component</span>
 </div>
-<div class="p-5 flex flex-col gap-3 relative z-20">
-<h3 class="text-body-lg font-headline-md text-on-surface font-semibold">Digital Personal Card</h3>
-<p class="text-body-md font-body-md text-on-surface-variant line-clamp-2 text-sm">An interactive vCard replacement built with pure CSS transitions and flexbox layouts.</p>
-<button class="mt-2 text-sm font-label-sm text-white bg-gradient-to-r from-primary-container to-secondary py-2.5 px-4 rounded-lg flex items-center justify-center gap-2 hover:scale-[1.02] transition-transform shadow-[0_10px_20px_rgba(56,189,248,0.15)]">
-                 Lihat Project <span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+<div class="p-6 flex flex-col gap-4 relative z-20">
+<h3 class="text-headline-md font-headline-md text-on-surface font-semibold">Digital Personal Card</h3>
+<p class="text-body-md font-body-md text-on-surface-variant line-clamp-3">An interactive vCard replacement built with pure CSS transitions and flexbox layouts.</p>
+<button class="mt-4 text-sm font-label-sm text-white bg-gradient-to-r from-primary-container to-secondary py-3 px-6 rounded-xl flex items-center justify-center gap-2 hover:scale-[1.02] transition-transform shadow-[0_10px_20px_rgba(56,189,248,0.15)] w-full">
+            Lihat Project <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
 </button>
 </div>
 </div>
 <!-- Card 3 -->
-<div class="snap-center shrink-0 w-[280px] bg-white/70 backdrop-blur-xl rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-secondary/10 relative group">
+<div class="bg-white/70 backdrop-blur-xl rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-secondary/10 relative group">
 <div class="absolute inset-0 bg-gradient-to-br from-white/50 to-transparent pointer-events-none z-10"></div>
-<div class="h-40 w-full relative">
-<img class="w-full h-full object-cover" data-alt="Screenshot of an elegant login portal interface. The design uses a split screen with a moody, artistic photo on one side and a clean, frosted glass form on the other." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFqfojXYUsq3fuoAkxDIdNrdB3mCVb6pQO75RYQwvPfT0rXMY1K1EC1bJ7KRMczE1-CvSpTuiui9oFmIXa-4vE7bpAAgRM0MEX_FXSC1ehRbKA7SDnjlQ314076UJ6hzgXJUDa6-Mm8ciFkSNt4pkfJmLb2HIp83MahjXYu7vD0MUlv-966Mg5cZe2WtdRr2trkiqv-xJF35852c4dCC6AINU_QStsKE4qE2p9ivgqJw4hehRFrekKaQ"/>
+<div class="h-56 w-full relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Screenshot of an elegant login portal interface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFqfojXYUsq3fuoAkxDIdNrdB3mCVb6pQO75RYQwvPfT0rXMY1K1EC1bJ7KRMczE1-CvSpTuiui9oFmIXa-4vE7bpAAgRM0MEX_FXSC1ehRbKA7SDnjlQ314076UJ6hzgXJUDa6-Mm8ciFkSNt4pkfJmLb2HIp83MahjXYu7vD0MUlv-966Mg5cZe2WtdRr2trkiqv-xJF35852c4dCC6AINU_QStsKE4qE2p9ivgqJw4hehRFrekKaQ"/>
 <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-<span class="absolute bottom-3 left-3 text-white text-label-sm font-label-sm bg-black/30 backdrop-blur-md px-2 py-1 rounded-md">Authentication</span>
+<span class="absolute bottom-4 left-4 text-white text-label-sm font-label-sm bg-black/30 backdrop-blur-md px-3 py-1.5 rounded-md">Authentication</span>
 </div>
-<div class="p-5 flex flex-col gap-3 relative z-20">
-<h3 class="text-body-lg font-headline-md text-on-surface font-semibold">Premium Login Portal</h3>
-<p class="text-body-md font-body-md text-on-surface-variant line-clamp-2 text-sm">A secure authentication flow featuring custom input styling and micro-interactions.</p>
-<button class="mt-2 text-sm font-label-sm text-white bg-gradient-to-r from-primary-container to-secondary py-2.5 px-4 rounded-lg flex items-center justify-center gap-2 hover:scale-[1.02] transition-transform shadow-[0_10px_20px_rgba(56,189,248,0.15)]">
-                 Lihat Project <span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+<div class="p-6 flex flex-col gap-4 relative z-20">
+<h3 class="text-headline-md font-headline-md text-on-surface font-semibold">Premium Login Portal</h3>
+<p class="text-body-md font-body-md text-on-surface-variant line-clamp-3">A secure authentication flow featuring custom input styling and micro-interactions.</p>
+<button class="mt-4 text-sm font-label-sm text-white bg-gradient-to-r from-primary-container to-secondary py-3 px-6 rounded-xl flex items-center justify-center gap-2 hover:scale-[1.02] transition-transform shadow-[0_10px_20px_rgba(56,189,248,0.15)] w-full">
+            Lihat Project <span class="material-symbols-outlined text-[18px]">arrow_outward</span>
 </button>
 </div>
 </div>
 </div>
+</div>
 </section>
-<!-- Gallery Section -->
-<section class="px-margin-mobile py-12">
-<h2 class="text-headline-md font-headline-md text-on-surface mb-6">Moments in Focus</h2>
-<div class="grid grid-cols-2 gap-3 auto-rows-[120px]">
-<!-- Item 1: Span 2 cols -->
-<div class="col-span-2 row-span-2 rounded-2xl overflow-hidden relative shadow-sm group">
-<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A dynamic live music performance shot from the crowd's perspective. The stage is bathed in intense cyan and royal blue lighting, capturing the energy of the band playing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJtfc0rxpaX29_o9djO57_GWrFEa2COGmy6bDm89n5hqCuQ_FQed60NJbNw8GaW6gBoeQ9vYUktjRpF773lgGaojJ8nLmqTdKKDWCZkgi3R4oMUr-Jk0cMSmQ4_jawAGzjbf_kGWyVF639f3CMrrDZbpBN24co27Z8inTCWwgvhed6V1ylurUaTAWkpDA13T-wus73xlnyrJp4rdjG9YtW550TfWwhGKHeTk7mWlo90MKukBt_0TXxig"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
-<span class="text-white font-label-sm text-sm tracking-wide">Live at The Roxy</span>
+<!-- Moments in Focus (Gallery) Section -->
+<section class="px-margin-desktop py-section-gap">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col gap-unit items-center text-center mb-10">
+<h2 class="font-display-lg text-display-lg text-on-surface">Moments in Focus</h2>
+<div class="w-16 h-1 rounded-full bg-secondary-container"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 auto-rows-[250px]">
+<!-- Item 1: Span 2 cols, 2 rows -->
+<div class="lg:col-span-2 lg:row-span-2 rounded-2xl overflow-hidden relative shadow-md group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A dynamic live music performance shot from the crowd's perspective" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJtfc0rxpaX29_o9djO57_GWrFEa2COGmy6bDm89n5hqCuQ_FQed60NJbNw8GaW6gBoeQ9vYUktjRpF773lgGaojJ8nLmqTdKKDWCZkgi3R4oMUr-Jk0cMSmQ4_jawAGzjbf_kGWyVF639f3CMrrDZbpBN24co27Z8inTCWwgvhed6V1ylurUaTAWkpDA13T-wus73xlnyrJp4rdjG9YtW550TfWwhGKHeTk7mWlo90MKukBt_0TXxig"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<span class="text-white font-label-sm text-lg tracking-wide">Live at The Roxy</span>
 </div>
 </div>
 <!-- Item 2 -->
-<div class="rounded-xl overflow-hidden relative shadow-sm group">
-<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A candid, behind-the-scenes black and white photo of a musician tuning a guitar in a dimly lit studio, focusing on the texture of the instrument." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADwfX89xQTECFToDIuQN4wjuGHAB0MOk1faYe6latYyWcMvJDaGQqVislinrZSB4grMVuBgulmkMOHdewZ9LydKvjznohtc7fFbUOS6N6hBwTw6PQwrOXx_P-VyXr83P87_cl76bwQbc0dVfb23y0Q0iRPyfpa7WdqPd2MhB90StU-e0EB3lEQetX77fUfJGxb3e7Dm7NWC8Dc6Cu_wwxxQiAXnIpTe5XVJ97t1ycI6Sn_c_xQXGeg3w"/>
+<div class="rounded-2xl overflow-hidden relative shadow-md group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A candid, behind-the-scenes black and white photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADwfX89xQTECFToDIuQN4wjuGHAB0MOk1faYe6latYyWcMvJDaGQqVislinrZSB4grMVuBgulmkMOHdewZ9LydKvjznohtc7fFbUOS6N6hBwTw6PQwrOXx_P-VyXr83P87_cl76bwQbc0dVfb23y0Q0iRPyfpa7WdqPd2MhB90StU-e0EB3lEQetX77fUfJGxb3e7Dm7NWC8Dc6Cu_wwxxQiAXnIpTe5XVJ97t1ycI6Sn_c_xQXGeg3w"/>
 </div>
 <!-- Item 3 -->
-<div class="rounded-xl overflow-hidden relative shadow-sm group">
-<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A close-up aesthetic shot of a laptop screen displaying colorful code lines (HTML/CSS) in a dark theme editor, with a blurry coffee cup in the foreground." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoqx2_9yAR0jVEtNEUDGniNFIm9ZvKspN3iJtT49YduZciD-7hAA9aHsfD-9yRVIv5rc3K6c-SLMRo6YzqeF3SCHQOxOQMRXSHDfk2kodBlSD2RFRxBkkW07EWN0ebD_pqjSgWRDofJRZ4iPYTqCZ1wXNfqaCZ9QQaoT6GG5U2kVlpENAgVPbyZwa4ql_umG81h7VmyIa3SiHkvc0aJTV2fJ4rtoL12aovXhODeh-9CLhNhHPccnXetQ"/>
+<div class="rounded-2xl overflow-hidden relative shadow-md group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A close-up aesthetic shot of a laptop screen displaying colorful code lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoqx2_9yAR0jVEtNEUDGniNFIm9ZvKspN3iJtT49YduZciD-7hAA9aHsfD-9yRVIv5rc3K6c-SLMRo6YzqeF3SCHQOxOQMRXSHDfk2kodBlSD2RFRxBkkW07EWN0ebD_pqjSgWRDofJRZ4iPYTqCZ1wXNfqaCZ9QQaoT6GG5U2kVlpENAgVPbyZwa4ql_umG81h7VmyIa3SiHkvc0aJTV2fJ4rtoL12aovXhODeh-9CLhNhHPccnXetQ"/>
 </div>
 <!-- Item 4: Span 2 cols -->
-<div class="col-span-2 rounded-2xl overflow-hidden relative shadow-sm group">
-<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 hover:object-top" data-alt="A wide shot of a full band rehearsal in a spacious, sunlit industrial loft. Instruments are scattered around, creating an artistic, organized chaos." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqwV9kQU17OCKZ18NcykdXCuhk7SCkmJuNTWmTHILavApAJaShxCwLqrEBuLOW7L_gkNcdAZ32FfXb8HRyUdVfZaUsBRMnFSGOGEV3gymJh4Dse_BpPE_41aoyT0tEH4z6F-45kADklBgWjaEayaCm3BygsJywMT1mTqorX6pMVELzfqJ6rFyVBNcdf8d3j_LefUcfNaibWI9MdUSWdguIhhcnPYmo862Sgqj_sX9GTuOx67J7gj5lqQ"/>
+<div class="lg:col-span-2 rounded-2xl overflow-hidden relative shadow-md group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 hover:object-top" data-alt="A wide shot of a full band rehearsal in a spacious, sunlit industrial loft" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqwV9kQU17OCKZ18NcykdXCuhk7SCkmJuNTWmTHILavApAJaShxCwLqrEBuLOW7L_gkNcdAZ32FfXb8HRyUdVfZaUsBRMnFSGOGEV3gymJh4Dse_BpPE_41aoyT0tEH4z6F-45kADklBgWjaEayaCm3BygsJywMT1mTqorX6pMVELzfqJ6rFyVBNcdf8d3j_LefUcfNaibWI9MdUSWdguIhhcnPYmo862Sgqj_sX9GTuOx67J7gj5lqQ"/>
 <div class="absolute inset-0 bg-primary/10 mix-blend-overlay"></div>
 </div>
 </div>
+</div>
 </section>
-<!-- Contact Section -->
-<section class="px-margin-mobile py-16 bg-surface-container relative">
-<!-- Decorative Background element -->
-<div class="absolute top-0 right-0 w-64 h-64 bg-secondary/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/4"></div>
-<div class="relative z-10">
-<h2 class="text-headline-lg-mobile font-headline-lg-mobile text-on-surface mb-2">Let's Connect</h2>
-<p class="text-body-md font-body-md text-on-surface-variant mb-8">Whether it's for a gig, a collaboration, or just to say hello.</p>
-<form class="flex flex-col gap-6" onsubmit="event.preventDefault();">
+<!-- Let's Connect Section -->
+<section class="px-margin-desktop py-section-gap bg-surface-container relative" id="contact">
+<div class="absolute top-0 right-0 w-96 h-96 bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/4"></div>
+<div class="max-w-container-max mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-margin-desktop items-center">
+<div>
+<h2 class="text-display-lg font-display-lg text-on-surface mb-4">Let's Connect</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-12 max-w-md">Whether it's for a gig, a collaboration, or just to say hello, I'd love to hear from you.</p>
+<div class="flex flex-col gap-8">
+<p class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-[0.2em]">Find me elsewhere</p>
+<div class="flex gap-6">
+<a class="w-14 h-14 rounded-full bg-surface shadow-md border border-secondary/10 flex items-center justify-center text-on-surface-variant hover:text-secondary hover:scale-110 transition-all" href="#">
+<span class="material-symbols-outlined text-[24px]">photo_camera</span>
+</a>
+<a class="w-14 h-14 rounded-full bg-surface shadow-md border border-secondary/10 flex items-center justify-center text-on-surface-variant hover:text-secondary hover:scale-110 transition-all" href="#">
+<span class="material-symbols-outlined text-[24px]">music_note</span>
+</a>
+<a class="w-14 h-14 rounded-full bg-surface shadow-md border border-secondary/10 flex items-center justify-center text-on-surface-variant hover:text-secondary hover:scale-110 transition-all" href="#">
+<span class="material-symbols-outlined text-[24px]">code</span>
+</a>
+<a class="w-14 h-14 rounded-full bg-surface shadow-md border border-secondary/10 flex items-center justify-center text-on-surface-variant hover:text-secondary hover:scale-110 transition-all" href="#">
+<span class="material-symbols-outlined text-[24px]">work</span>
+</a>
+</div>
+</div>
+</div>
+<div class="bg-surface/80 backdrop-blur-xl p-10 rounded-3xl shadow-xl border border-secondary/10">
+<form class="flex flex-col gap-8" onsubmit="event.preventDefault();">
 <div class="relative">
 <input class="peer w-full bg-transparent border-b border-on-surface-variant/30 py-3 text-body-lg font-body-lg text-on-surface focus:outline-none focus:border-secondary transition-colors" id="name" placeholder=" " type="text"/>
 <label class="absolute left-0 top-3 text-on-surface-variant/60 text-body-lg font-body-lg transition-all peer-focus:-top-4 peer-focus:text-label-sm peer-focus:text-secondary peer-not-placeholder-shown:-top-4 peer-not-placeholder-shown:text-label-sm" for="name">Your Name</label>
@@ -134,31 +386,21 @@
 <label class="absolute left-0 top-3 text-on-surface-variant/60 text-body-lg font-body-lg transition-all peer-focus:-top-4 peer-focus:text-label-sm peer-focus:text-secondary peer-not-placeholder-shown:-top-4 peer-not-placeholder-shown:text-label-sm" for="email">Email Address</label>
 </div>
 <div class="relative mt-2">
-<textarea class="peer w-full bg-transparent border-b border-on-surface-variant/30 py-3 text-body-lg font-body-lg text-on-surface focus:outline-none focus:border-secondary transition-colors resize-none" id="message" placeholder=" " rows="3"></textarea>
+<textarea class="peer w-full bg-transparent border-b border-on-surface-variant/30 py-3 text-body-lg font-body-lg text-on-surface focus:outline-none focus:border-secondary transition-colors resize-none" id="message" placeholder=" " rows="4"></textarea>
 <label class="absolute left-0 top-3 text-on-surface-variant/60 text-body-lg font-body-lg transition-all peer-focus:-top-4 peer-focus:text-label-sm peer-focus:text-secondary peer-not-placeholder-shown:-top-4 peer-not-placeholder-shown:text-label-sm" for="message">Your Message</label>
 </div>
-<button class="mt-4 w-full bg-gradient-to-r from-primary-container to-secondary text-white py-4 rounded-xl font-headline-md text-[16px] tracking-wide shadow-[0_10px_30px_rgba(56,189,248,0.2)] hover:shadow-[0_15px_40px_rgba(56,189,248,0.3)] transition-all flex justify-center items-center gap-2" type="submit">
-              Send Message
-              <span class="material-symbols-outlined text-[18px]">send</span>
+<button class="mt-6 w-full bg-gradient-to-r from-primary-container to-secondary text-white py-4 rounded-xl font-headline-md text-[18px] tracking-wide shadow-[0_10px_30px_rgba(56,189,248,0.2)] hover:shadow-[0_15px_40px_rgba(56,189,248,0.3)] transition-all flex justify-center items-center gap-2 transform hover:scale-[1.02]" type="submit">
+          Send Message
+          <span class="material-symbols-outlined text-[20px]">send</span>
 </button>
 </form>
-<div class="mt-12 flex flex-col items-center gap-4">
-<p class="text-label-sm font-label-sm text-on-surface-variant uppercase tracking-[0.2em]">Find me elsewhere</p>
-<div class="flex gap-4">
-<a class="w-12 h-12 rounded-full bg-surface shadow-sm border border-secondary/10 flex items-center justify-center text-on-surface-variant hover:text-secondary hover:scale-110 transition-all" href="#">
-<span class="material-symbols-outlined">photo_camera</span>
-</a>
-<a class="w-12 h-12 rounded-full bg-surface shadow-sm border border-secondary/10 flex items-center justify-center text-on-surface-variant hover:text-secondary hover:scale-110 transition-all" href="#">
-<span class="material-symbols-outlined">music_note</span>
-</a>
-<a class="w-12 h-12 rounded-full bg-surface shadow-sm border border-secondary/10 flex items-center justify-center text-on-surface-variant hover:text-secondary hover:scale-110 transition-all" href="#">
-<span class="material-symbols-outlined">code</span>
-</a>
-<a class="w-12 h-12 rounded-full bg-surface shadow-sm border border-secondary/10 flex items-center justify-center text-on-surface-variant hover:text-secondary hover:scale-110 transition-all" href="#">
-<span class="material-symbols-outlined">work</span>
-</a>
-</div>
 </div>
 </div>
 </section>
-</div></main></body></html>
+</div>
+<style>
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+</style></main><footer class="w-full bg-surface-container-lowest border-t border-secondary/10 py-section-gap pb-40"><div class="max-w-container-max mx-auto px-margin-desktop flex flex-col items-center text-center"><div class="mb-8 font-headline-lg text-headline-lg text-on-surface">Shea Lea</div><div class="flex gap-gutter mb-12"><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Instagram</a><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Spotify</a><a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">YouTube</a></div><p class="text-label-sm text-label-sm uppercase tracking-widest text-outline">© 2024 SHEA LEA PERFORMANCE ART. ALL RIGHTS RESERVED.</p></div></footer><div class="fixed bottom-0 left-0 w-full h-20 bg-surface/40 backdrop-blur-2xl border-t border-secondary/20 z-50 flex items-center px-margin-desktop"><div class="max-w-container-max mx-auto w-full flex items-center justify-between"><div class="flex items-center gap-4"><div class="w-12 h-12 bg-surface-container rounded-lg glitter-surface"></div><div class="flex flex-col"><span class="text-body-md font-semibold text-on-surface">Latest Single</span><span class="text-label-sm text-outline">Coming Soon</span></div></div><div class="flex items-center gap-6"><span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-secondary">skip_previous</span><div class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center text-white shadow-[0_0_20px_rgba(56,189,248,0.4)] cursor-pointer hover:scale-105 transition-transform"><span class="material-symbols-outlined">play_arrow</span></div><span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-secondary">skip_next</span></div><div class="w-48 h-1 bg-surface-container-high rounded-full overflow-hidden"><div class="w-1/3 h-full bg-gradient-to-r from-secondary to-on-tertiary-container shadow-[0_0_10px_rgba(56,189,248,0.6)]"></div></div></div></div></body></html>
